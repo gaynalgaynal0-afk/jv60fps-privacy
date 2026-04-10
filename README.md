@@ -1,1 +1,0 @@
-# jv60fps-privacy
